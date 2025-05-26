@@ -48,12 +48,3 @@ PermitRootLogin yes
 ```bash
 sudo systemctl restart ssh
 ```
-3. Add Egress rules to the test3_network
-![Alt text](https://github.com/cattyman919/ApacheCloudStack_Kelompok9/blob/main/image/image_SSH_3.png)
-
-4. Configure Firewall from Public IP Address
-![Alt text](https://github.com/cattyman919/ApacheCloudStack_Kelompok9/blob/main/image/image_SSH_5.png)
-![Alt text](https://github.com/cattyman919/ApacheCloudStack_Kelompok9/blob/main/image/image_SSH_4.png)
-
-5. Configure Port Forwarding for SSH
-![Alt text](https://github.com/cattyman919/ApacheCloudStack_Kelompok9/blob/main/image/image_SSH_2.png)
