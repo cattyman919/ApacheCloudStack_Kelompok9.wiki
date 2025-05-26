@@ -51,7 +51,7 @@ bridges:
     parameters:
       stp: false
       forward-delay: 0
-``
+```
 ![netplan config](https://github.com/cattyman919/ApacheCloudStack_Kelompok9/blob/main/image/image_netplan.png)
 
 Jalankan:
