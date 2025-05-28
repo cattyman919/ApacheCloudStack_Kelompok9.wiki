@@ -2,6 +2,11 @@
 
 ISO stands for the International Organization for Standardization. It is an independent, non-governmental international body that develops and publishes global standards to ensure the quality, safety, efficiency, and interoperability of products, services, and systems across a wide range of industries—including cloud computing.
 
+## Video Guideline
+
+[![ISO Setup & Launch Instance From ISO](https://img.youtube.com/vi/E8Pq-wVS8es/0.jpg)](https://youtu.be/E8Pq-wVS8es)
+
+
 ## How to add Iso in CloudStack
 
 1. Add Iso
