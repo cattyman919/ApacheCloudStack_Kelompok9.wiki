@@ -1,5 +1,10 @@
 ## Launch Instance from ISO
 
+
+## Video Guideline
+
+[![ISO Setup & Launch Instance From ISO](https://img.youtube.com/vi/E8Pq-wVS8es/0.jpg)](https://youtu.be/E8Pq-wVS8es)
+
 1. Add Instance
    
    Go to instances on the left side of the dashboard and click add instance.
