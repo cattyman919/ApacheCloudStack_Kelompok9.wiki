@@ -1,5 +1,9 @@
 # Network Setup
 
+## Video Guidline
+
+[![Apache Cloudstack Installation](https://img.youtube.com/vi/VlF2fn_pIzA/0.jpg)](https://youtu.be/VlF2fn_pIzA)
+
 Kami menggunakan bridge `cloudbr0` untuk seluruh trafik (management, guest, public, storage).
 
 ## 1. Install bridge-utils
