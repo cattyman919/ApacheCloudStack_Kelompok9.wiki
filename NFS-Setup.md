@@ -1,5 +1,9 @@
 # NFS Setup
 
+## Video Guideline
+
+[![Apache Cloudstack Installation](https://img.youtube.com/vi/VlF2fn_pIzA/0.jpg)](https://youtu.be/VlF2fn_pIzA)
+
 NFS is a distributed file system protocol that allows systems to share directories and files over a network. NFS works in a client-server model, where the server exports directories, and clients mount them to access them.
 
 ## The Role of NFS in CloudStack
