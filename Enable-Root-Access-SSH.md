@@ -1,6 +1,6 @@
 # Enable SSH Root Access
 
-## Video Guidline
+## Video Guideline
 
 [![Apache Cloudstack Installation](https://img.youtube.com/vi/VlF2fn_pIzA/0.jpg)](https://youtu.be/VlF2fn_pIzA)
 
