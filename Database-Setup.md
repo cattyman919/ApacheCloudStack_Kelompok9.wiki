@@ -1,5 +1,9 @@
 # Installing MySQL Database in CloudStack Environment
 
+## Video Guideline
+
+[![Apache Cloudstack Installation](https://img.youtube.com/vi/VlF2fn_pIzA/0.jpg)](https://youtu.be/VlF2fn_pIzA)
+
 To set up MySQL database in your CloudStack environment, follow these steps:
 
 1.  **Update Package Repository:**
