@@ -1,5 +1,9 @@
 # Management Server Setup
 
+## Video Guidline
+
+[![Apache Cloudstack Installation](https://img.youtube.com/vi/VlF2fn_pIzA/0.jpg)](https://youtu.be/VlF2fn_pIzA)
+
 ## Tambahkan repository:
 
 ```bash
