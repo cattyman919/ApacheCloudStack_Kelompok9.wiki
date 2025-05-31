@@ -12,7 +12,7 @@
 
 [network]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Network-Setup
 [root_access]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Enable-Root-Access-SSH
-[management_server]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Network-Setup
+[management_server]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Management-Server
 [database_setup]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Database-Setup
 [nfs_setup]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/NFS-Setup
 [kvm_setup]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/KVM-Setup
