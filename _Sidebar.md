@@ -10,6 +10,10 @@
 ### 8. [ISO Setup][iso_setup]
 ### 9. [Launch Instance][instance]
 
+##Tambahan:
+
+### - [Setup Tailscale][tailscale]
+
 [network]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Network-Setup
 [root_access]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Enable-Root-Access-SSH
 [management_server]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Management-Server
