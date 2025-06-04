@@ -25,6 +25,10 @@ Dokumentasi ini mencakup tahapan instalasi dan konfigurasi lengkap, mulai dari s
 8. `docs/iso-setup.md`: Instalasi ISO 
 9. `docs/launch_instance.md`:  Peluncuran instance
 
+Tambahan:
+
+- `docs/tailscale-setup.md`: Setup Tailscale VPN untuk akses private
+
 ## Video Guidline
 
 ### Apache Cloudstack Installation 
