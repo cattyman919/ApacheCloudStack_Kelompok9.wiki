@@ -12,7 +12,7 @@
 
 ##Tambahan:
 
-### - [Setup Tailscale][tailscale]
+### [Setup Tailscale][tailscale]
 
 [network]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Network-Setup
 [root_access]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Enable-Root-Access-SSH
@@ -23,3 +23,4 @@
 [cloudstack_setup]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Apache-CloudStack-Setup
 [iso_setup]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/ISO-Setup
 [instance]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Launch-Instance
+[tailscale]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/setup-tailscale
