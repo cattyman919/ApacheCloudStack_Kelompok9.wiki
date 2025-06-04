@@ -10,7 +10,7 @@
 ### 8. [ISO Setup][iso_setup]
 ### 9. [Launch Instance][instance]
 
-##Tambahan:
+## Tambahan:
 
 ### [Setup Tailscale][tailscale]
 
