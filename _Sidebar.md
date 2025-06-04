@@ -23,4 +23,4 @@
 [cloudstack_setup]: https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Apache-CloudStack-Setup
 [iso_setup]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/ISO-Setup
 [instance]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Launch-Instance
-[tailscale]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/setup-tailscale
+[tailscale]:https://github.com/cattyman919/ApacheCloudStack_Kelompok9/wiki/Setup-Tailscale
